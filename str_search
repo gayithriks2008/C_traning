@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+    char des[100] = " we are super kids ";
+    char se[10] = "super";
+
+    if (strstr(des, se) != NULL)
+        printf("Found");
+    else
+        printf("Not found");
+}
